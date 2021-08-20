@@ -5,7 +5,8 @@ apt-get update && apt-get install -y \
         curl zip unzip libtool swig zlib1g-dev pkg-config \
         git wget xz-utils python3-mock libpython3-dev \
         libpython3-all-dev python3-pip g++ gcc make \
-        pciutils cpio gosu git liblapack-dev liblapacke-dev
+        pciutils cpio gosu git liblapack-dev liblapacke-dev \
+        libopenmpi-dev
 pip3 install --upgrade pip \
     && pip3 install --upgrade onnx \
     && pip3 install --upgrade onnxruntime \
