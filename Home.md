@@ -79,6 +79,10 @@ BUILD_CAFFE2_OPS=OFF \
 INTERN_BUILD_ATEN_OPS=OFF \
 python3 setup.py build
 
+
+export PYTHONPATH=$PYTHONPATH:${PWD}
+python3 tools/codegen/gen.py
+
 USE_NCCL=OFF \
 USE_MKLDNN=OFF \
 USE_FBGEMM=OFF \
