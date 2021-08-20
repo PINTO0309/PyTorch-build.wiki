@@ -34,6 +34,7 @@ pip3 install --upgrade pip \
 pip3 install -r requirements.txt
 python3 setup.py clean
 
+### NG
 USE_NCCL=OFF \
 USE_MKLDNN=OFF \
 USE_FBGEMM=OFF \
@@ -44,6 +45,7 @@ BUILD_CAFFE2=OFF \
 BUILD_CAFFE2_OPS=OFF \
 python3 setup.py build
 
+### NG
 USE_NCCL=OFF \
 USE_MKLDNN=OFF \
 USE_FBGEMM=ON \
