@@ -64,6 +64,7 @@ USE_ROCM=OFF \
 BUILD_TEST=OFF \
 BUILD_CAFFE2=OFF \
 BUILD_CAFFE2_OPS=OFF \
+USE_NNPACK=OFF \
 python3 setup.py build
 ```
 ```
