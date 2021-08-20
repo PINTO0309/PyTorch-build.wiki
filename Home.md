@@ -31,6 +31,7 @@ pip3 install --upgrade pip \
     && ldconfig
 pip3 install -r requirements.txt
 python3 setup.py clean
+
 USE_NCCL=OFF \
 USE_MKLDNN=OFF \
 USE_FBGEMM=OFF \
