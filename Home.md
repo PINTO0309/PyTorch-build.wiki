@@ -1,6 +1,5 @@
 Mac x86_64 + v1.9.0 + Docker
 ```
-DEBIAN_FRONTEND=noninteractive
 apt-get update && apt-get install -y \
         automake autoconf libpng-dev nano wget npm \
         curl zip unzip libtool swig zlib1g-dev pkg-config \
