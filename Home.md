@@ -17,6 +17,7 @@ pip3 install --upgrade pip \
     && pip3 install --upgrade six \
     && pip3 install --upgrade wheel \
     && pip3 install --upgrade moc \
+    && pip3 install numpy==1.19.5 \
     && ldconfig
 pip3 install -r requirements.txt
 USE_NCCL=OFF USE_MKLDNN=OFF python3 setup.py build
