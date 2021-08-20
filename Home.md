@@ -19,6 +19,14 @@ pip3 install --upgrade pip \
     && pip3 install --upgrade wheel \
     && pip3 install --upgrade moc \
     && pip3 install numpy==1.19.5 \
+    && pip3 install astunparse \
+    && pip3 install mkl \
+    && pip3 install mkl-include \
+    && pip3 install setuptools \
+    && pip3 install typing_extensions \
+    && pip3 install future \
+    && pip3 install requests \
+    && pip3 install dataclasses \
     && ldconfig
 pip3 install -r requirements.txt
 python setup.py clean
