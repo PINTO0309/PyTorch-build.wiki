@@ -31,7 +31,15 @@ pip3 install --upgrade pip \
     && ldconfig
 pip3 install -r requirements.txt
 python3 setup.py clean
-USE_NCCL=OFF USE_MKLDNN=OFF USE_FBGEMM=OFF USE_CUDA=OFF USE_ROCM=OFF BUILD_TEST=OFF python3 setup.py build
+USE_NCCL=OFF \
+USE_MKLDNN=OFF \
+USE_FBGEMM=OFF \
+USE_CUDA=OFF \
+USE_ROCM=OFF \
+BUILD_TEST=OFF \
+BUILD_CAFFE2=OFF \
+BUILD_CAFFE2_OPS=OFF \
+python3 setup.py build
 ```
 
 ```
