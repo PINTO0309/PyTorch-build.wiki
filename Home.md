@@ -23,5 +23,5 @@ pip3 install --upgrade pip \
 pip3 install -r requirements.txt
 make clean
 USE_NCCL=OFF USE_FBGEMM=OFF python3 setup.py build
-USE_NCCL=OFF USE_MKLDNN=OFF python3 setup.py build
+USE_NCCL=OFF USE_MKLDNN=OFF USE_FBGEMM=OFF python3 setup.py build
 ```
