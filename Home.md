@@ -26,8 +26,7 @@ pip3 install --upgrade pip \
     && pip3 install typing_extensions \
     && pip3 install future \
     && pip3 install requests \
-    && pip3 install dataclasses \
-    && pip3 install libuv \
+    && pip3 install dataclasses
     && ldconfig
 pip3 install -r requirements.txt
 python setup.py clean
