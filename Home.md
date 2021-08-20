@@ -83,6 +83,7 @@ python3 setup.py build
 export PYTHONPATH=$PYTHONPATH:${PWD}
 python3 tools/codegen/gen.py
 
+### NG
 USE_NCCL=OFF \
 USE_MKLDNN=OFF \
 USE_FBGEMM=OFF \
