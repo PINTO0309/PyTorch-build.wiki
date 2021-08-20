@@ -20,5 +20,6 @@ pip3 install --upgrade pip \
     && pip3 install numpy==1.19.5 \
     && ldconfig
 pip3 install -r requirements.txt
+make clean
 USE_NCCL=OFF USE_MKLDNN=OFF python3 setup.py build
 ```
