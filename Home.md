@@ -27,7 +27,6 @@ pip3 install --upgrade pip \
     && pip3 install future \
     && pip3 install requests \
     && pip3 install dataclasses \
-    && pip3 install pkg-config \
     && pip3 install libuv \
     && ldconfig
 pip3 install -r requirements.txt
