@@ -1,5 +1,6 @@
-Mac x86_64 + v1.9.0 + Docker
-https://github.com/pytorch/pytorch/issues/51592
+Mac x86_64 + v1.9.0 + Docker  
+https://github.com/pytorch/pytorch/issues/51592  
+https://github.com/pytorch/pytorch/issues/56144
 ```
 apt-get update && apt-get install -y \
         automake autoconf libpng-dev nano wget npm \
