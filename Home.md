@@ -42,7 +42,96 @@ BUILD_CAFFE2=OFF \
 BUILD_CAFFE2_OPS=OFF \
 python3 setup.py build
 ```
-
+```
+-- 
+-- ******** Summary ********
+-- General:
+--   CMake version         : 3.18.4
+--   CMake command         : /usr/local/lib/python3.8/dist-packages/cmake/data/bin/cmake
+--   System                : Linux
+--   C++ compiler          : /usr/bin/c++
+--   C++ compiler id       : GNU
+--   C++ compiler version  : 9.3.0
+--   Using ccache if found : ON
+--   Found ccache          : CCACHE_PROGRAM-NOTFOUND
+--   CXX flags             :  -Wno-deprecated -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -fopenmp -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOCUPTI -DUSE_QNNPACK -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -Wno-narrowing -Wall -Wextra -Werror=return-type -Wno-missing-field-initializers -Wno-type-limits -Wno-array-bounds -Wno-unknown-pragmas -Wno-sign-compare -Wno-unused-parameter -Wno-unused-variable -Wno-unused-function -Wno-unused-result -Wno-unused-local-typedefs -Wno-strict-overflow -Wno-strict-aliasing -Wno-error=deprecated-declarations -Wno-stringop-overflow -Wno-psabi -Wno-error=pedantic -Wno-error=redundant-decls -Wno-error=old-style-cast -fdiagnostics-color=always -faligned-new -Wno-unused-but-set-variable -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Werror=cast-function-type -Wno-stringop-overflow
+--   Build type            : Release
+--   Compile definitions   : ONNX_ML=1;ONNXIFI_ENABLE_EXT=1;ONNX_NAMESPACE=onnx_torch;HAVE_MMAP=1;_FILE_OFFSET_BITS=64;HAVE_SHM_OPEN=1;HAVE_SHM_UNLINK=1;HAVE_MALLOC_USABLE_SIZE=1;USE_EXTERNAL_MZCRC;MINIZ_DISABLE_ZIP_READER_CRC32_CHECKS
+--   CMAKE_PREFIX_PATH     : /usr/lib/python3.8/site-packages
+--   CMAKE_INSTALL_PREFIX  : /work/torch
+--   USE_GOLD_LINKER       : OFF
+-- 
+--   TORCH_VERSION         : 1.9.0
+--   CAFFE2_VERSION        : 1.9.0
+--   BUILD_CAFFE2          : OFF
+--   BUILD_CAFFE2_OPS      : OFF
+--   BUILD_CAFFE2_MOBILE   : OFF
+--   BUILD_STATIC_RUNTIME_BENCHMARK: OFF
+--   BUILD_TENSOREXPR_BENCHMARK: OFF
+--   BUILD_BINARY          : OFF
+--   BUILD_CUSTOM_PROTOBUF : ON
+--     Link local protobuf : ON
+--   BUILD_DOCS            : OFF
+--   BUILD_PYTHON          : True
+--     Python version      : 3.8.10
+--     Python executable   : /usr/bin/python3
+--     Pythonlibs version  : 3.8.10
+--     Python library      : /usr/lib/libpython3.8.so.1.0
+--     Python includes     : /usr/include/python3.8
+--     Python site-packages: lib/python3.8/site-packages
+--   BUILD_SHARED_LIBS     : ON
+--   CAFFE2_USE_MSVC_STATIC_RUNTIME     : OFF
+--   BUILD_TEST            : False
+--   BUILD_JNI             : OFF
+--   BUILD_MOBILE_AUTOGRAD : OFF
+--   BUILD_LITE_INTERPRETER: OFF
+--   INTERN_BUILD_MOBILE   : 
+--   USE_BLAS              : 1
+--     BLAS                : generic
+--   USE_LAPACK            : 1
+--     LAPACK              : generic
+--   USE_ASAN              : OFF
+--   USE_CPP_CODE_COVERAGE : OFF
+--   USE_CUDA              : OFF
+--   USE_ROCM              : OFF
+--   USE_EIGEN_FOR_BLAS    : ON
+--   USE_FBGEMM            : OFF
+--     USE_FAKELOWP          : OFF
+--   USE_KINETO            : ON
+--   USE_FFMPEG            : OFF
+--   USE_GFLAGS            : OFF
+--   USE_GLOG              : OFF
+--   USE_LEVELDB           : OFF
+--   USE_LITE_PROTO        : OFF
+--   USE_LMDB              : OFF
+--   USE_METAL             : OFF
+--   USE_PYTORCH_METAL     : OFF
+--   USE_FFTW              : OFF
+--   USE_MKL               : OFF
+--   USE_MKLDNN            : OFF
+--   USE_NCCL              : OFF
+--   USE_NNPACK            : ON
+--   USE_NUMPY             : ON
+--   USE_OBSERVERS         : ON
+--   USE_OPENCL            : OFF
+--   USE_OPENCV            : OFF
+--   USE_OPENMP            : ON
+--   USE_TBB               : OFF
+--   USE_VULKAN            : OFF
+--   USE_PROF              : OFF
+--   USE_QNNPACK           : ON
+--   USE_PYTORCH_QNNPACK   : ON
+--   USE_REDIS             : OFF
+--   USE_ROCKSDB           : OFF
+--   USE_ZMQ               : OFF
+--   USE_DISTRIBUTED       : ON
+--     USE_MPI             : ON
+--     USE_GLOO            : ON
+--     USE_TENSORPIPE      : ON
+--   USE_DEPLOY           : OFF
+--   Public Dependencies  : Threads::Threads
+--   Private Dependencies : pthreadpool;cpuinfo;qnnpack;pytorch_qnnpack;nnpack;XNNPACK;/usr/lib/x86_64-linux-gnu/libnuma.so;fp16;/usr/lib/x86_64-linux-gnu/openmpi/lib/libmpi_cxx.so;/usr/lib/x86_64-linux-gnu/openmpi/lib/libmpi.so;gloo;tensorpipe;foxi_loader;rt;fmt::fmt-header-only;kineto;gcc_s;gcc;dl
+```
 ```
 [7/1796] Building CXX object caffe2/CMakeFiles/torch_cpu.dir/__/torch/csrc/autograd/generated/TraceType_4.cpp.o
 FAILED: caffe2/CMakeFiles/torch_cpu.dir/__/torch/csrc/autograd/generated/TraceType_4.cpp.o 
